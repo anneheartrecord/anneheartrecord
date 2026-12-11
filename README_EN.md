@@ -72,8 +72,6 @@
 | offer-radar | Research the company behind a recruiting email | [Repository](https://github.com/anneheartrecord/offer-radar) | [1](https://github.com/anneheartrecord/offer-radar/stargazers) |
 | github-recruiter | Find candidates through open source projects | [Repository](https://github.com/anneheartrecord/github-recruiter) | [1](https://github.com/anneheartrecord/github-recruiter/stargazers) |
 | skill-codex | Browse skills by topic | [Repository](https://github.com/anneheartrecord/skill-codex) | [1](https://github.com/anneheartrecord/skill-codex/stargazers) |
-| novel-world-film | Make narrated films about fictional worlds | [Repository](https://github.com/anneheartrecord/novel-world-film) | [0](https://github.com/anneheartrecord/novel-world-film/stargazers) |
-| github-worth-skill | Generate a playful GitHub profile valuation | [Repository](https://github.com/anneheartrecord/github-worth-skill) | [0](https://github.com/anneheartrecord/github-worth-skill/stargazers) |
 
 </details>
 
@@ -94,7 +92,6 @@
 | Inside Hermes Agent | Trace tool registration and message routing， then compare three agent architectures． | [Read](https://anneheartrecord.github.io/hermes-agent-anatomy/) | [117](https://github.com/anneheartrecord/hermes-agent-anatomy/stargazers) |
 | Job hunting guide | A guide to résumés， interviews and job preparation | [Read](https://github.com/anneheartrecord/job-hunting-guide) | [22](https://github.com/anneheartrecord/job-hunting-guide/stargazers) |
 | Inside OpenClaw | See how one gateway connects messaging channels， models and extensions to an assistant． | [Read](https://anneheartrecord.github.io/openclaw-anatomy/) | [3](https://github.com/anneheartrecord/openclaw-anatomy/stargazers) |
-| The Life of Su Dongpo | Explore 24 stops on a map of Su Shi’s life alongside his career and poetry． | [Explore the map](https://anneheartrecord.github.io/sudongpo-life/) | [0](https://github.com/anneheartrecord/sudongpo-life/stargazers) |
 
 [Blog](https://www.charles-cheng.com/blog) · [Artifact collection](https://claude.ai/artifact/C9AQDBafrtZjDvsgBASSqY) · [All public repositories](https://github.com/anneheartrecord?tab=repositories)
 
@@ -105,10 +102,6 @@
 | dsh-desk-pet | Follow DeepSeek Harness activity through a macOS desktop pet and make a new skin from a photo． | [Preview and install](https://github.com/anneheartrecord/dsh-desk-pet) | [6](https://github.com/anneheartrecord/dsh-desk-pet/stargazers) |
 | talk-mbti | Explore the four MBTI dimensions through a conversation with an AI． | [Start a conversation](https://mbti.charles-cheng.com) · [Source](https://github.com/anneheartrecord/talk-mbti) | [3](https://github.com/anneheartrecord/talk-mbti/stargazers) |
 | salary-timer | Watch earnings accrue during a working day | [Repository](https://github.com/anneheartrecord/salary-timer) | [2](https://github.com/anneheartrecord/salary-timer/stargazers) |
-| github-worth | Get a playful valuation of a GitHub profile from public contributions， with commentary from an AI． | [Run locally](https://github.com/anneheartrecord/github-worth) | [0](https://github.com/anneheartrecord/github-worth/stargazers) |
-| memory-atlas | Map travel memories from photos | [Repository](https://github.com/anneheartrecord/memory-atlas) | [0](https://github.com/anneheartrecord/memory-atlas/stargazers) |
-| jingdezhen-travel | Explore travel routes in Jingdezhen | [Repository](https://github.com/anneheartrecord/jingdezhen-travel) | [0](https://github.com/anneheartrecord/jingdezhen-travel/stargazers) |
-| planet-forge | Generate planets with a shader | [Repository](https://github.com/anneheartrecord/planet-forge) | [0](https://github.com/anneheartrecord/planet-forge/stargazers) |
 
 ## Social
 

@@ -72,8 +72,6 @@
 | offer-radar | 根据招聘邮件整理公司背景。 | [仓库](https://github.com/anneheartrecord/offer-radar) | [1](https://github.com/anneheartrecord/offer-radar/stargazers) |
 | github-recruiter | 根据开源项目寻找候选人。 | [仓库](https://github.com/anneheartrecord/github-recruiter) | [1](https://github.com/anneheartrecord/github-recruiter/stargazers) |
 | skill-codex | 按主题查找 Skill。 | [仓库](https://github.com/anneheartrecord/skill-codex) | [1](https://github.com/anneheartrecord/skill-codex/stargazers) |
-| novel-world-film | 把网文世界观做成配音长片。 | [仓库](https://github.com/anneheartrecord/novel-world-film) | [0](https://github.com/anneheartrecord/novel-world-film/stargazers) |
-| github-worth-skill | 在 Agent 里生成 GitHub 身价趣评。 | [仓库](https://github.com/anneheartrecord/github-worth-skill) | [0](https://github.com/anneheartrecord/github-worth-skill/stargazers) |
 
 </details>
 
@@ -94,7 +92,6 @@
 | Hermes Agent 源码解析 | 从工具注册读到消息网关，再比较三个 Agent 框架的取舍。 | [阅读](https://anneheartrecord.github.io/hermes-agent-anatomy/) | [117](https://github.com/anneheartrecord/hermes-agent-anatomy/stargazers) |
 | 求职指南 | 整理简历、面试和求职准备的方法。 | [阅读](https://github.com/anneheartrecord/job-hunting-guide) | [22](https://github.com/anneheartrecord/job-hunting-guide/stargazers) |
 | OpenClaw 源码解析 | 看一个网关怎样把聊天渠道、模型和扩展接到同一个助手上。 | [阅读](https://anneheartrecord.github.io/openclaw-anatomy/) | [3](https://github.com/anneheartrecord/openclaw-anatomy/stargazers) |
-| 苏东坡的一生 | 沿地图走过苏轼生平的二十四站，对照他的仕途与诗文。 | [打开地图](https://anneheartrecord.github.io/sudongpo-life/) | [0](https://github.com/anneheartrecord/sudongpo-life/stargazers) |
 
 [更多文章](https://www.charles-cheng.com/blog) · [Artifact 作品总目录](https://claude.ai/artifact/C9AQDBafrtZjDvsgBASSqY) · [所有公开仓库](https://github.com/anneheartrecord?tab=repositories)
 
@@ -105,10 +102,6 @@
 | dsh-desk-pet | 在 macOS 桌面看 DeepSeek Harness 是否正在工作，还可以用自己的照片给桌宠换皮肤。 | [预览与安装](https://github.com/anneheartrecord/dsh-desk-pet) | [6](https://github.com/anneheartrecord/dsh-desk-pet/stargazers) |
 | talk-mbti | 和 AI 聊聊天，从自己的回答里看 MBTI 四个维度。 | [开始对话](https://mbti.charles-cheng.com) · [源码](https://github.com/anneheartrecord/talk-mbti) | [3](https://github.com/anneheartrecord/talk-mbti/stargazers) |
 | salary-timer | 实时查看工作时间折算的收入。 | [仓库](https://github.com/anneheartrecord/salary-timer) | [2](https://github.com/anneheartrecord/salary-timer/stargazers) |
-| github-worth | 输入 GitHub 用户名，按公开贡献算一份趣味身价，再读 AI 点评。 | [本地运行](https://github.com/anneheartrecord/github-worth) | [0](https://github.com/anneheartrecord/github-worth/stargazers) |
-| memory-atlas | 把旅行照片做成记忆地图。 | [仓库](https://github.com/anneheartrecord/memory-atlas) | [0](https://github.com/anneheartrecord/memory-atlas/stargazers) |
-| jingdezhen-travel | 探索景德镇的旅行路线。 | [仓库](https://github.com/anneheartrecord/jingdezhen-travel) | [0](https://github.com/anneheartrecord/jingdezhen-travel/stargazers) |
-| planet-forge | 用着色器生成星球。 | [仓库](https://github.com/anneheartrecord/planet-forge) | [0](https://github.com/anneheartrecord/planet-forge/stargazers) |
 
 ## 社媒
 
