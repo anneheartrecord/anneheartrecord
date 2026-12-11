@@ -2,10 +2,6 @@
 
 # Charles Cheng · 安妮的心动录
 
-我在深圳做 AI Agent 产品，之前在腾讯音乐做云原生基础设施。工作之外，我把读书笔记做成地图，用代码拍视频，也写 Agent 源码解析。
-
-[个人站](https://www.charles-cheng.com/)
-
 ## 工作经历
 
 - **Rezona** · AI Agent · 2026.05 — 至今
@@ -16,11 +12,35 @@
 
 - **TML** · 容器开发实习 · 2022.09 — 2022.12
 
-**技术栈**　Go · Python · JavaScript · Shell · Vue.js · Docker · Kubernetes
+### 技术栈
+
+<p>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell"/>
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+<img src="https://img.shields.io/badge/AI%20Agent-8B5CF6?style=flat-square&logo=huggingface&logoColor=white" alt="AI Agent"/>
+</p>
 
 ## GitHub 活动统计
 
-![anneheartrecord · GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anneheartrecord&theme=default)
+<div align="center">
+<img width="720" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anneheartrecord&theme=default" alt="贡献概览"/>
+</div>
+
+<div align="center">
+<img width="355" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anneheartrecord&theme=default" alt="账号统计"/>
+<img width="355" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anneheartrecord&theme=default&utcOffset=8" alt="提交时段（UTC＋8）"/>
+</div>
+
+<div align="center">
+<img width="720" src="https://streak-stats.demolab.com/?user=anneheartrecord&hide_border=true" alt="连续贡献天数"/>
+</div>
 
 ## Agent Skills
 
