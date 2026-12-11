@@ -2,10 +2,6 @@
 
 # Charles Cheng · 安妮的心动录
 
-I build AI agent products in Shenzhen． Previously I worked on cloud infrastructure at Tencent Music． Outside work I map connections between books， make videos with code and write guides to agent internals．
-
-[Website](https://www.charles-cheng.com/)
-
 ## Experience
 
 - **Rezona** · AI Agent · 2026.05 — present
@@ -16,11 +12,35 @@ I build AI agent products in Shenzhen． Previously I worked on cloud infrastruc
 
 - **TML** · Container development intern · 2022.09 — 2022.12
 
-**Tech stack**　Go · Python · JavaScript · Shell · Vue.js · Docker · Kubernetes
+### Tech stack
+
+<p>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell"/>
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+<img src="https://img.shields.io/badge/AI%20Agent-8B5CF6?style=flat-square&logo=huggingface&logoColor=white" alt="AI Agent"/>
+</p>
 
 ## GitHub activity
 
-![anneheartrecord · GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anneheartrecord&theme=default)
+<div align="center">
+<img width="720" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anneheartrecord&theme=default" alt="Contribution overview"/>
+</div>
+
+<div align="center">
+<img width="355" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anneheartrecord&theme=default" alt="Account statistics"/>
+<img width="355" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anneheartrecord&theme=default&utcOffset=8" alt="Commits by time of day（UTC＋8）"/>
+</div>
+
+<div align="center">
+<img width="720" src="https://streak-stats.demolab.com/?user=anneheartrecord&hide_border=true" alt="Contribution streaks"/>
+</div>
 
 ## Agent Skills
 
